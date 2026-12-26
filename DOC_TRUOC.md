@@ -1,16 +1,15 @@
 # Vanguard Zero: đọc trước
 
-Bản cho người làm tiếp ở ngoài, đóng gói ngày 26/12/2026 (giờ Việt Nam). Gói này đủ hình, mô hình 3D, mã và tài liệu, không cần mở trang hay tài khoản nào của Bi.
+Bản cho người làm tiếp ở ngoài, cập nhật ngày 26/12/2026 (bản đóng gói v1.1 sau khi hoàn tất các việc tồn của v1.0). Gói này đủ hình, mô hình 3D, mã và tài liệu, không cần mở trang hay tài khoản nào của Bi.
 
 "Bi" là chủ dự án. "Kênh" trong tài liệu cũ là một mảng việc, mỗi mảng một thư mục (mục 7). Đây là ghi chép, không phải lệnh: lời Bi mới nhất luôn thắng tệp này.
 
-**Đang ở đâu:** cả vòng chơi đã nối trên trang sảnh. Ước giống Survivor.io khoảng 85%, có thể lệch 5%, tự chấm từ báo cáo các mảng. Chưa ai chơi trên điện thoại thật.
+**Đang ở đâu:** cả vòng chơi 24 chương, Thử thách 3 bậc, Trùm mùa, Nhiệm vụ ngày + tuần, Tuần tra, 6 số kinh tế, luật hồi sinh (3 lượt đầu/ngày miễn phí → 30 Ngọc), rèn SS từ 2 món S đỏ, 8 tinh anh bản đồ (`TA_MAP`), rơi đồ theo chương (cả web lẫn mã app Android), các bản vá mất Vàng / thùng / quái kẹt góc / giảm giật và bản cài **`VanguardZero_v1.1_debug.apk`** đã hoàn tất đồng bộ trong gói v1.1. Ước giống Survivor.io khoảng 90% về luật và nhịp chơi. Chưa ai chơi thử bản gói này trên điện thoại thật.
 
 **Bắt đầu thế nào**
-1. Giải nén cả năm tệp zip vào cùng một chỗ, chúng gộp thành một thư mục `VanguardZero/`.
-2. Chạy hai trang trong máy (mục 4), chơi thử vài phút.
+1. Giải nén cả năm tệp zip vào cùng một chỗ, chúng gộp thành một thư mục `VanguardZero/` (hoặc cài thẳng `VanguardZero_v1.1_debug.apk` lên điện thoại Android 8.0+).
+2. Chạy hai trang web trong máy (mục 4), chơi thử vài phút trên trình duyệt / điện thoại thật.
 3. Đọc mục 2 và 6 ở đây, rồi `BAN_GIAO.md` trong thư mục của mảng định làm.
-4. Việc đầu tiên: sửa lỗi mất Vàng (việc 1, mục 6).
 
 ## 1. Ý tưởng, đúng lời Bi
 
@@ -30,7 +29,7 @@ Bi cho tự quyết phần thiết kế. Hỏi Bi khi tốn tiền hoặc xóa h
 
 ## 2. Đã chốt, đừng đổi
 
-- Thang đồ thường: xanh lá, lam, tím (+2), vàng (+3), đỏ (+4). Đồ S bắt đầu từ tím. SS màu trắng, chỉ ra từ lò rèn, tối đa cấp 200.
+- Thang đồ thường: xanh lá, lam, tím (+2), vàng (+3), đỏ (+4). Đồ S bắt đầu từ tím. SS màu trắng, chỉ ra từ lò rèn (cần 2 món S đỏ + 1.000 Đá + 500.000 Vàng), tối đa cấp 200.
 - Hợp nhất: món chính và 2 món cùng ô, cùng màu, khác món cũng được.
 - S nhân 3, SS nhân 2, vũ khí S tăng thêm 20%. SS phải mạnh hơn S.
 - 8 nền bản đồ, 10 kỹ năng với tên và hình đã duyệt.
@@ -42,12 +41,12 @@ Luật riêng của từng mảng (36 quái, ba dạng quái, bảng giá...) �
 
 | Trang | Thư mục | Số bản | Số tệp |
 |---|---|---|---|
-| Sảnh (đã có trận mới bên trong) | `1_hai_trang_game/sanh/` | 1798214330-bb19 | 504 |
-| Trận chơi thử đứng riêng | `1_hai_trang_game/tran/` | 1798212998-ddc8 | 188 |
+| Sảnh (đã ghép trận mới + chế độ + nhiệm vụ ngày + 6 số kinh tế) | `1_hai_trang_game/sanh/` | v1.1-20261226 (từ 1798214330-bb19) | 505 |
+| Trận chơi thử đứng riêng | `1_hai_trang_game/tran/` | v1.1-20261226 (từ 1798212998-ddc8) | 188 |
 
-- Đây là bản chép đủ của hai trang Bi đang chạy, lấy ngày 26/12/2026, khớp từng tệp. **Sửa tiếp thì lấy hai thư mục này làm gốc.**
-- Trận có hai bản: `tran/` là bản gốc, `sanh/s/tran/` là bản đã ghép vào sảnh. Cách ghép lại: `2_ma_va_tai_lieu/sanh/vz-sanh-chinh/nhap-tran-moi/GHEP_THAT.md`.
-- Bạn không cập nhật được trang của Bi. Làm xong thì gửi lại thư mục đã sửa cho Bi, hoặc đưa lên chỗ chứa web tĩnh nào cũng được. Nơi Bi đang chứa chỉ nhận tối đa 512 tệp mỗi trang, sảnh đã dùng 504, nên thêm hình phải gộp vào tệp mã.
+- Hai thư mục này là bản gốc mới nhất đã ghép đủ mọi bản vá trong mục 5. **Sửa tiếp thì lấy hai thư mục này làm gốc.**
+- Trận có hai bản: `tran/` là bản gốc, `sanh/s/tran/` là bản đã ghép vào sảnh. Cách ghép lại bằng một lệnh: `2_ma_va_tai_lieu/sanh/vz-sanh-chinh/nhap-tran-moi/GHEP_THAT.md`.
+- Nơi Bi đang chứa chỉ nhận tối đa 512 tệp mỗi trang, sảnh đang dùng **505 / 512 tệp** (còn 7 chỗ), nên thêm hình mới phải gộp vào tệp mã.
 
 ## 4. Chạy trong máy
 
@@ -74,53 +73,53 @@ export NODE_PATH=~/jsd/node_modules
 cp -r <gói>/2_ma_va_tai_lieu/sanh/vz-sanh-chinh ~/vz
 rm -r ~/vz/lam-viec && cp -r <gói>/1_hai_trang_game/sanh ~/vz/lam-viec
 cd ~/vz
-node kiem-tra/4-loi.js lam-viec            # phải ra 25/25
-node kiem-tra/13-tran-ruong.js lam-viec    # phải ra 33 đúng
-bash nhap-tran-moi/ghep-tat-ca.sh lam-viec <gói>/1_hai_trang_game/tran ~/ra    # ghép lại trận vào sảnh rồi chạy 9 bài, mọi bài phải đúng
+node kiem-tra/4-loi.js lam-viec            # 25/25 luồng qua
+node kiem-tra/13-tran-ruong.js lam-viec    # 34/34 đúng
+node kiem-tra/11-s-ss.js lam-viec          # Tất cả đúng
+bash nhap-tran-moi/ghep-tat-ca.sh lam-viec <gói>/1_hai_trang_game/tran ~/ra    # ghép lại và chạy 12 bài (1,2,4,5,7,8,9,14,15,16,17,18), mọi bài phải đúng
 ```
 
 Bài thử của mảng khác: mục "chạy thử" trong `BAN_GIAO.md` của mảng đó. Nhiều kịch bản ghi cứng đường dẫn của máy cũ, xem `BANG_DOI_DUONG_DAN.md` trước khi chạy.
 
-## 5. Đã lên trang (theo báo cáo từng mảng)
+## 5. Đã lên trang và trong gói v1.1
 
-- 24 chương nối nhau, 3 trùm mỗi chương, 3 kiểu bản đồ, thùng, ngọc 3 màu.
-- Luật kỹ năng: 3 thẻ bốc chung, 10 món hỗ trợ, tiến hóa cần 5 sao và đúng cặp.
-- Sảnh: trận mới, đồ mặc có tác dụng, 3 rương mốc, rơi đồ khi thắng, nhiệm vụ tuần, tuần tra nhanh.
-- Khiên Tinh Tú 25% mỗi 15 giây: đã có ở sảnh, **trang trận đứng riêng còn số cũ 30% mỗi 12 giây**.
+- **24 chương nối nhau**, 3 trùm mỗi chương, 3 kiểu bản đồ, thùng, ngọc 3 màu.
+- **Luật kỹ năng + bản cân bằng `chinh_so_1`:** 3 thẻ bốc chung, 10 món hỗ trợ, tiến hóa cần 5 sao và đúng cặp; đã ghép `ky_nang/chinh_so_1.zip` (nâng Kiếm Ma, Song Kiếm, Pháo Hư Không, vẫn dưới SS).
+- **Độ khó và khiên Tinh Tú đồng bộ cả hai trang:** `CHS` cuối `3.2 / 2.4 / 3.2`, `CHD` cuối `125 / 320 / 215`, khiên 6 món Tinh Tú `25% HP / 15 giây` trên cả `sanh` và `tran` đứng riêng (đã đo nốt 5 ô còn thiếu: `C14 do4t` 6/6, `C16 do4t` 5/6, `C24 S2` 4/6, `C24 S3` 2/6, `C10 vang` 6/6).
+- **Sửa lỗi mất Vàng / thoát dở trận / tải lại / ẩn tab (`17-bo-do.js` 11/11):** thoát giữa trận ("Sảnh chính", nút lùi) hoặc tải lại từ `>= 60s` hay lúc đang gục đều chốt đủ Vàng, EXP, rương mốc đã đạt; tải lại `< 60s` khi còn sống cho đánh lại cùng phiếu không mất thêm Năng lượng; ẩn tab tự tạm dừng trận Chương; khóa chống ghi đè khi mở 2 tab.
+- **Sửa 2 lỗi thùng và quái kẹt góc sân kín (`kiem_thung_quai.js` 7/7):** thùng nằm trong rào trùm tự vỡ khi dựng rào; Súng Bong Bóng ưu tiên thùng `< 90px`; quái thường không bắn xa bị kẹt `< 6px` sau `1s` ở xa người `> 90px` tự lách ngang.
+- **Thử thách 3 bậc và Trùm mùa (`16-che-do.js` 22/22):** đã ghép `VZCheDo` vào `tran` và `s/lib/che_do.js` + màn kết quả `#kqcd` vào `sanh` (Thử thách 24 chương × 3 bậc, 0 Năng lượng, thưởng lần đầu; Trùm mùa 14 ngày/mùa, 12 trùm xoay vòng, 2 lượt/ngày, 5 mốc sát thương).
+- **6 số kinh tế (`va_kinh_te.py`, `thu_va.js` 18/18):** đã áp lên sảnh và gắn vào bước `5c2` của `ghep-tat-ca.sh`:
+  1. Tự hồi `1 Năng lượng / 15 phút` tới trần `30` (`st.nlt`, chống lùi đồng hồ).
+  2. Giá Vàng lên cấp trang bị `450 + 300 × cấp` (nhân 3).
+  3. Tuần tra thêm `+1 Bản thiết kế / giờ` (Tuần tra nhanh 5 giờ được `+5 Bản thiết kế`).
+  4. EXP lên cấp tài khoản `L` tăng dần `250 × (L − 4)`, trần `4.000 EXP/cấp`.
+  5. Rèn Thần khí SS chốt điều kiện **2 món S bậc Đỏ + 1.000 Đá tiến hóa + 500.000 Vàng** (`11-s-ss.js` kiểm đạt).
+- **Luật hồi sinh & Tinh anh 8 bản đồ (`18-ngay-nghingo.js` 46/46):**
+  - Hồi sinh trong trận từ sảnh: tối đa `1 lần/trận`; **3 lượt đầu mỗi ngày miễn phí**, từ lượt thứ 4 trong ngày tốn **30 Ngọc** (khớp app Android).
+  - 8 bản đồ có **8 Tinh anh hộ vệ riêng** (`TA_MAP`: *Ốc Sên Giáp Kẹo, Hải Mã Giáp Băng, Sên Nấm Bọt Tím, Bọ Hung Dung Nham, Bọ Cạp Giáp Vàng, Rùa Giáp San Hô, Chiến Giáp Phong Đỏ, Chiến Xa Neon*) với tên, bảng màu, giáp/vương miện vẽ trực tiếp không tốn thêm tệp ảnh.
+- **Nhiệm vụ ngày đếm việc thật + sửa lỗi nghi ngờ:** 6 nhiệm vụ ngày + 5 rương mốc `20..100` đếm việc thật (`st.ngay`) và có `VZW.nhanNgay(st, now)`; nút `"NHẬN +15"` Năng lượng miễn phí giới hạn đúng `2 lượt/ngày`; mở khóa thật `Rook` (qua Chương 3), `Jett` (qua Chương 6), `Mira` (`15.000 Vàng`); bỏ `src=""` thừa ở `ht9.html`; trận đọc cài đặt `vzset` ở sảnh.
+- **Giảm giật trong trận:** tăng `BD_CUT` từ `6` lên `12` (p95 khung dựng ô `25,89 → 19,00 ms`), rải hiệu ứng quái tan khi vào sân trùm ra 8 khung (đỉnh 0,5s lúc vào sân trùm `178,1 → 39,3 ms`), và gọi `.close()` giải phóng `ImageBitmap` trùm cũ trong `q3boss()`.
+- **App Android & tệp APK cài thẳng (`5_ma_android/app_v4/`, `VanguardZero_v1.1_debug.apk`):** đã đồng bộ bảng rơi đồ 24 chương `DROP_TABLE` + Bản thiết kế theo đúng ô món rơi, sửa lỗi biên dịch `@get:DrawableRes` ở `BattleEngine.kt:211`, vượt qua cả 7 bộ JUnit (`sai=0`) và dựng thành công tệp **`VanguardZero_v1.1_debug.apk`** (Android 8+, đã ký debug).
 
 ## 6. Việc còn lại, theo thứ tự này
 
-Đường dẫn tính từ `2_ma_va_tai_lieu/`.
-
-1. **Sửa mất Vàng khi thoát hoặc tải lại giữa trận (nặng).** `kiem_thu/kiem-thu/vong-choi/va/A-B-C.diff`. Lỗi thoát giữa trận đã thử sửa đạt, lỗi tải lại đạt một phần, tạm dừng khi ẩn trang chưa kết luận. Đoạn sửa làm trên sảnh bản 4a7f, phải thử lại trên bản mới. Sửa cả sảnh và trận cùng lúc.
-2. **Bản vá độ khó.** Sau luật kỹ năng, đồ S và SS ở chương cuối dễ hơn. Bản nháp kèm khiên mới ở `ai/vanguard-zero-24-chuong/ban-nhap/chinh-kho/DOC_TRUOC.md`, đo gần xong. Nên ghép chung với việc 3 để đo một lần.
-3. **Ghép `ky_nang/chinh_so_1.zip`.** Kiếm Ma chương 18 từ 2/16 lên 13/32. Song Kiếm, Pháo Hư Không cũng mạnh hơn, vẫn thua SS.
-4. **Hai lỗi thùng**, `ban_do/loi_chuong_13_24/LOI.md`. Thùng trong rào trùm đánh không vỡ; Súng Bong Bóng bỏ qua thùng sát người. Có đoạn sửa, mới thử ngắn.
-5. **Quái đứng im ở góc sân kín, chương 12**, `quai/quai_3d/loi_chuong_1_12.md`. Khả năng cao do quái chen nhau, chưa chứng minh, đoạn sửa chưa thử.
-6. **Thử thách 3 bậc và trùm mùa.** Phần trận xong trên bản riêng (`ai/vanguard-zero-24-chuong/ban-rieng-che-do/`), chưa lên trang. Màn ở sảnh mới có thiết kế, chưa có mã (`sanh/vz-sanh-chinh/nhap-che-do/DOC.md`). Hiện các nút này ở sảnh vẫn mở trận cũ chương 1.
-7. **6 số kinh tế**, `can_bang/kinh-te/DE_XUAT.md`. Chờ Bi quyết, xem ngay dưới.
-8. **Nhiệm vụ ngày** vẫn là thẻ mẫu, chưa đếm việc thật.
-9. **Chỗ giật:** hai khung đầu khi vào trận và lúc vào sân trùm, `kiem_thu/kiem-thu/giat/DANH_SACH_GIAT.md`. Mới đo trên máy chủ, chưa thử sửa.
-10. **Kiểm các nghi ngờ** trong `kiem_thu/kiem-thu/vong-choi/DANH_SACH_LOI.md`, trước hết nút "NHẬN +15" Năng lượng có vẻ nhận không giới hạn.
-11. **App Android:** đồ rơi còn theo luật cũ, chưa dựng APK. Phải hỏi Bi trước khi cài công cụ dựng. Mã ở `5_ma_android/app_v4/`.
-12. Sau khi ghép 1 đến 6: thử cả vòng với túi mới và túi cũ, rồi nhờ Bi chơi trên điện thoại.
-
-**Chờ Bi quyết**
-- **Năng lượng tự hồi** 1 điểm mỗi 15 phút, và 5 số kinh tế khác. Hiện không hồi nên mỗi ngày chỉ đánh được khoảng 4 trận. Mô phỏng: qua chương 24 từ khoảng 108 ngày còn 57 ngày.
-- Hồi sinh miễn phí (đang dùng, 1 lần mỗi trận) hay tốn Ngọc.
-- Rèn SS cần 2 món S đã lên đỏ có đúng ý không.
-- Hình tinh anh riêng cho 8 bản đồ, cần chọn dáng.
+1. **Chơi thử trên điện thoại thật:** cài `VanguardZero_v1.1_debug.apk` lên máy Android (Android 8.0+) và mở bản web trên trình duyệt điện thoại để kiểm cảm giác chạm 1 ngón, độ mượt 3D, âm thanh và nhịp độ khó thực tế.
+2. **Mỏ Vàng & Phụ bản ở sảnh web:** hiện vẫn mở trận mẫu `battle.html` (Thử thách 3 bậc và Trùm mùa đã chuyển sang trận 3D mới `s/tran/`).
+3. **Làm lại hệ phụ kiện kỹ năng ở sảnh và dựng mô hình 3D `.glb` riêng cho 8 tinh anh / 35 trang bị mượn hình** nếu về sau muốn nâng cấp thêm mỹ thuật.
+4. **Xuất bản APK Release lên Play Store:** khi phát hành chính thức, tạo keystore riêng và đặt `keystore.properties` theo `5_ma_android/app_v4/keystore.properties.example`.
 
 ## 7. Trong gói có gì
 
 | Thư mục | Tệp zip | Có gì |
 |---|---|---|
 | `DOC_TRUOC.md`, `BANG_DOI_DUONG_DAN.md` | cả năm zip | tệp này và bảng đổi đường dẫn cũ |
-| `1_hai_trang_game/` | `VanguardZero_1_hai_trang_game.zip` | hai trang đủ mã, hình, 3D |
-| `2_ma_va_tai_lieu/` | `VanguardZero_2_ma_va_tai_lieu.zip` | mã nguồn, bài thử, bàn giao từng mảng |
+| `1_hai_trang_game/` | `VanguardZero_1_hai_trang_game.zip` | hai trang đủ mã, hình, 3D (đã ghép mọi bản vá v1.1) |
+| `2_ma_va_tai_lieu/` | `VanguardZero_2_ma_va_tai_lieu.zip` | mã nguồn, kịch bản ghép, bài thử, bàn giao từng mảng |
 | `3_hinh_goc/` | `VanguardZero_3_hinh_goc.zip` | hình gốc để vẽ lại, ảnh mẫu bản đồ |
 | `4_mo_hinh_3D/` | `VanguardZero_4_mo_hinh_3D.zip` | mô hình `.glb` |
-| `5_ma_android/` | `VanguardZero_5_ma_android.zip` | mã app Kotlin và bộ hình 2D của app |
+| `5_ma_android/` | `VanguardZero_5_ma_android.zip` | mã app Kotlin `app_v4` (đã có bảng rơi đồ 24 chương, biên dịch sạch) và bộ hình 2D của app |
+| Tệp cài Android | `VanguardZero_v1.1_debug.apk` | bản cài Android 8.0+ (25 MB, APK Signature Scheme v2) dựng từ `5_ma_android/app_v4` |
 
 **`2_ma_va_tai_lieu/`**
 
@@ -149,22 +148,19 @@ Bài thử của mảng khác: mục "chạy thử" trong `BAN_GIAO.md` của m�
 
 Thú cưng không có tệp `.glb` riêng: mô hình nằm trong `1_hai_trang_game/sanh/s/lib/pet_*3d_data.js`, ảnh da ở `sanh/s/bt/pet_*3d_tex.webp`.
 
-**`5_ma_android/`:** `app_v4/` là bản mới nhất, thay cho bản v3 cũ. Mở bằng Android Studio, đọc `HUONG_DAN_BUILD_GEMINI.md`. Chưa dựng APK lần nào từ bản này. `hinh_goc_2D/` là bộ hình SVG, PNG, âm thanh đời đầu của app.
+**`5_ma_android/`:** `app_v4/` là bản mới nhất, thay cho bản v3 cũ. Mở bằng Android Studio hoặc `gradle assembleDebug`, đọc `HUONG_DAN_BUILD_GEMINI.md`. Đã biên dịch và dựng thành công tệp `VanguardZero_v1.1_debug.apk` (Android SDK 34, Gradle 8.5, AGP 8.2.2). `hinh_goc_2D/` là bộ hình SVG, PNG, âm thanh đời đầu của app.
 
 **Không có trong gói:** mô hình gốc 366 MB Bi dựng trước khi làm sạch, video và ảnh chụp mẫu Bi quay, các bản lưu cũ của sảnh (ban-1 đến ban-5), nguồn hai trang thử hiệu ứng cũ. Cần thì hỏi Bi.
 
 ## 8. Đã thử và chưa thử
 
-**Đã thử khi đóng gói,** từ chính các tệp zip, bằng trình duyệt giả lập (`jsdom`, không vẽ hình):
-- Đủ 504 tệp sảnh và 188 tệp trận, khớp mã băm với hai trang đang chạy.
-- Mở trận, sảnh và các màn con qua máy chủ web trong máy: không thiếu tệp, không lỗi kịch bản.
-- Bài thử của sảnh: 25/25 và 33/33. Ghép lại trận vào sảnh rồi chạy 9 bài: đúng hết. Riêng bài 14 có lần báo sai khi máy bận, chạy một mình thì đúng 75; gặp vậy thì chạy lại riêng bài đó trên `~/ra/day-du`.
-- 59 mô hình `.glb` và mọi hình đều đọc được.
-- Đã quét email, khóa bí mật, link riêng: không còn.
+**Đã thử khi đóng gói v1.1,** bằng trình duyệt giả lập (`jsdom`), bộ vẽ 2D CPU (`@napi-rs/canvas`), máy ảo JVM Kotlin và Android SDK Build-Tools 34.0.0:
+- Đủ **505 tệp** sảnh (`<= 512`) và **188 tệp** trận.
+- Lệnh ghép tổng `ghep-tat-ca.sh` chạy sạch bước `5c2` (`thu_va.js` 18/18) và toàn bộ **12 bộ bài thử** (`1-tu-sanh` 32/32, `2-do-va-danh` 27/27, `4-ca-vong` 54/54, `5-24-chuong` 27/27, `7-do-vao-tran` 57/57, `8-hinh` 6/6, `9-luat-ky-nang` 38/38, `14-tuan-tuantra` 75/75, `15-roi-do` 25/25, `16-che-do` 22/22, `17-bo-do` 11/11, `18-ngay-nghingo` 46/46), cộng thêm `4-loi.js` (25/25), `13-tran-ruong.js` (34/34), `11-s-ss.js` (Tất cả đúng), `1-bam-het-nut.js` (702 nút, 0 lỗi), `thu_roi_do.js` (242/242).
+- Bài thử trang trận đứng riêng: `t_luat.js` (460/460), `t_do.js` (32/32), `luong2.js` (TẤT CẢ ĐẠT), `kiem_thung_quai.js` (7/7), đo trước/sau bằng `bench.js` + `phan-tich.js`.
+- Bài thử & dựng APK Android (`5_ma_android/app_v4`): cả 7 nhóm JUnit (`GearTest`, `GearEffectTest`, `EconomySpecTest`, `EconomyFuzzTest`, `SaveRoundTripTest`, `BattleSimTest`, `ProbeTest`) đạt `sai=0`; `gradle assembleDebug` xuất `VanguardZero_v1.1_debug.apk` đạt `apksigner verify` (v2 scheme).
 
 **Chưa ai kiểm**
-- Mở hai trang của gói bằng trình duyệt thật. Bản này chép nguyên từ hai trang đang chạy nên không sửa gì, nhưng phần 3D và hình vẽ của gói chưa được nhìn bằng mắt.
-- Điện thoại thật: độ mượt, chạm, 3D, âm thanh.
-- Độ khó của trang sảnh sau khi có luật kỹ năng.
-- Dựng app Android.
-- Mọi số đo là máy tự chơi, người thật có thể khác nhiều.
+- Mở hai trang bản v1.1 bằng trình duyệt thật với WebGL 3D và nhìn bằng mắt.
+- Cài `VanguardZero_v1.1_debug.apk` lên điện thoại Android thật để kiểm cảm giác chạm, độ mượt, độ nóng máy và âm thanh.
+- Mọi số đo độ khó là máy tự chơi, người thật chơi có thể khác.
